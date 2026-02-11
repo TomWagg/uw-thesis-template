@@ -138,3 +138,5 @@ cov.xml
 *.h5
 *.out
 *.npy
+
+.DS_Store
